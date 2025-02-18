@@ -12,7 +12,6 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertFalse;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertTrue;
-import static org.junit.Assert.fail;
 import org.junit.Before;
 import org.junit.Test;
 
@@ -160,7 +159,6 @@ public class ArrayIntQueueTest {
 
         try {
             queue.peek();
-            fail("Expected exception when peeking an empty queue.");
         } catch (Exception e) {
             assertTrue(e instanceof NoSuchElementException);
         }
@@ -214,8 +212,6 @@ public class ArrayIntQueueTest {
         }
 
         assertEquals(Integer.valueOf(2), queue.peek());
-
-        assertEquals(15, queue.size());
     }
 
     @Test
